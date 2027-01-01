@@ -65,6 +65,81 @@ How old is a girl when her family throws her a quinceañera?|15|13|16|18|The nam
 Haka
 Which people does the haka come from?|The Māori|The Inuit|The Zulu|The Sami|The All Blacks made it famous, but it’s also performed at funerals and to welcome important guests.
 ¿De qué pueblo viene la haka?|Del maorí|Del inuit|Del zulú|Del sami|Los All Blacks la hicieron famosa, pero también se baila en funerales y para recibir a invitados importantes.
+Etiquette_in_Asia
+In Thailand, what can look disrespectful when you post a letter?|Licking the stamp|Writing in red|Folding the letter|Using a used envelope|It’s the back of the stamp that causes the trouble. Bring a wet sponge.
+En Tailandia, ¿qué puede parecer una falta de respeto al enviar una carta?|Lamer el sello|Escribir en rojo|Doblar la carta|Reutilizar un sobre|El problema es pasarle la lengua por detrás. Lleva una esponjita.
+Etiquette_in_Asia
+What does all of Turkey do on 10 November at 9:05 in the morning?|Keep a minute’s silence|Drink a glass of tea|Ring every church bell|Change the clocks|It happens every year, across the entire country.
+¿Qué se hace en toda Turquía el 10 de noviembre a las 9:05 de la mañana?|Un minuto de silencio|Tomar un vaso de té|Tocar las campanas|Cambiar la hora|Pasa todos los años y en todo el país.
+Etiquette_in_Asia
+In Malaysia, what do you politely point at someone with?|Your thumb|Your index finger|Your elbow|Your chin|The index finger looks rude there.
+En Malasia, ¿con qué se señala educadamente a alguien?|Con el pulgar|Con el índice|Con el codo|Con la barbilla|Allí, hacerlo con el índice queda feo.
+Etiquette_in_Asia
+In China, what shouldn’t you do with your chopsticks?|Stand them up in the rice|Hold them in your left hand|Put them on a saucer|Share the same size|It looks like burning incense, which isn’t the mood you want at dinner.
+En China, ¿qué no hay que hacer con los palillos?|Clavarlos de pie en el arroz|Cogerlos con la izquierda|Apoyarlos en un platito|Usarlos del mismo tamaño|Parece incienso ardiendo, y no es el ambiente que buscas en una cena.
+Etiquette_in_Europe
+Which flowers should you never take to a dinner in Italy?|Chrysanthemums|Tulips|Sunflowers|Daisies|In Italy they’re only for funerals.
+¿Qué flores no hay que llevar nunca a una cena en Italia?|Crisantemos|Tulipanes|Girasoles|Margaritas|En Italia son solo para los funerales.
+Christmas_traditions
+What do many people in Japan eat at Christmas?|Fried chicken|Roast lamb|Pizza|Lobster|No turkey and no oven: just a bucket and a queue.
+¿Qué come mucha gente en Japón por Navidad?|Pollo frito|Cordero asado|Pizza|Langosta|Ni pavo ni horno: un cubo de pollo y listo.
+Christmas_traditions
+Who brings Greek children their presents, and when?|Saint Basil, on New Year’s Eve|Saint Nicholas, on 6 December|The Three Wise Men, in January|A goat, on Christmas morning|So a Greek child who’s been good has to wait a week longer.
+¿Quién les trae los regalos a los niños griegos, y cuándo?|San Basilio, en Nochevieja|San Nicolás, el 6 de diciembre|Los Reyes Magos, en enero|Una cabra, la mañana de Navidad|Así que los niños griegos que se portan bien esperan una semana más.
+Christmas_traditions
+In Colombia and Venezuela, if Santa makes the toys, who delivers them?|Baby Jesus|The postman|The grandparents|An owl|Santa passes them on to him. It’s what’s called teamwork.
+En Colombia y Venezuela, si Papá Noel hace los juguetes, ¿quién los reparte?|El Niño Jesús|El cartero|Los abuelos|Un búho|Papá Noel se los entrega a él. A eso se le llama trabajo en equipo.
+New_Year's_Eve
+How do Danes leap into the new year at midnight?|By jumping off a chair|By jumping over a dog|By running round the house|By diving into a lake|They climb up before the clock strikes and jump on the stroke of twelve.
+¿Cómo saltan los daneses al año nuevo a medianoche?|Desde una silla|Por encima de un perro|Corriendo alrededor de la casa|A un lago|Se suben antes de las campanadas y saltan cuando dan las doce.
+New_Year's_Eve
+In Finland, what do people drop into cold water on New Year’s Eve to see the future?|Melted metal|Hot candle wax|A raw egg|A boiled potato|The shape it takes as it hardens is what tells your fortune.
+En Finlandia, ¿qué se echa en agua fría en Nochevieja para adivinar el futuro?|Metal fundido|Cera caliente|Un huevo crudo|Una patata hervida|La forma que toma al endurecerse es la que te dice la suerte.
+New_Year's_Eve
+In Estonia, how many times should you eat on New Year’s Eve for good luck?|Seven, nine or twelve|Exactly once|Three, four or five|Twenty|Each meal is said to give you the strength of one more man for the year. And one more kilo.
+En Estonia, ¿cuántas veces conviene comer en Nochevieja para tener suerte?|Siete, nueve o doce|Solo una|Tres, cuatro o cinco|Veinte|Dicen que cada comida te da la fuerza de un hombre más para todo el año. Y un kilo más.
+New_Year's_Eve
+What colour underwear do Italians wear on New Year’s Eve for good luck?|Red|White|Green|Gold|It goes under everything else, so nobody checks.
+¿De qué color es la ropa interior que da suerte en Nochevieja en Italia?|Roja|Blanca|Verde|Dorada|Va debajo de todo lo demás, así que nadie lo comprueba.
+New_Year's_Eve
+Which meat do some Filipinos avoid serving at New Year?|Chicken|Pork|Beef|Goat|It’s the chicken’s one quiet night of the year.
+¿Qué carne evitan servir algunos filipinos en Año Nuevo?|El pollo|El cerdo|La ternera|La cabra|Es la única noche tranquila del año para el pollo.
+New_Year's_Eve
+How many times do Buddhist temples in Japan ring their bells at New Year?|108|12|24|365|It takes a lot longer than twelve strokes, and you don’t have to eat anything.
+¿Cuántas veces tocan las campanas los templos budistas de Japón en Año Nuevo?|108|12|24|365|Dura bastante más que doce campanadas, y no hay que comer nada.
+New_Year's_Eve
+How many grapes do Spaniards eat at midnight on New Year’s Eve?|Twelve|Seven|Ten|Twenty-four|One for each chime of the clock. Chewing properly is for amateurs.
+¿A qué va cada una de las doce uvas de Nochevieja en España?|A una campanada|A un deseo por persona|A un santo|A un signo del zodiaco|Una por campanada. Masticar bien es opcional.
+Birthday
+What is forbidden in North Korea on 8 July and 17 December?|Celebrating your birthday|Getting married|Cooking rice|Wearing blue|They’re the dates on which two of the country’s leaders died.
+¿Qué está prohibido en Corea del Norte el 8 de julio y el 17 de diciembre?|Celebrar tu cumpleaños|Casarte|Cocinar arroz|Vestir de azul|Son las fechas en que murieron dos líderes del país.
+Birthday
+What closes all over India on Gandhi’s birthday?|Liquor shops|Cinemas|Butcher’s shops|Schools of English|It’s done in his honour. The party is a sober one.
+¿Qué cierra en toda la India el día del cumpleaños de Gandhi?|Las tiendas de alcohol|Los cines|Las carnicerías|Las academias de inglés|Se hace en su honor. Es una fiesta sobria.
+Tooth_fairy
+Who swaps children’s baby teeth for a present in Spain?|A mouse called Pérez|A fairy called Luna|A dove|A seven-toothed cat|In France it’s a little mouse too, and in Italy one often stands in for the fairy.
+En España, el Ratoncito Pérez se lleva los dientes de leche. ¿Quién se los lleva en Francia?|Una ratoncita|Una paloma|Un gato de siete dientes|Un deshollinador|Se llama La Petite Souris. En Italia también hay un ratoncito que muchas veces sustituye al hada.
+Tooth_fairy
+What do children in Japan do when they lose a lower tooth?|Throw it up in the air|Bury it in the garden|Keep it in a silver box|Give it to their teacher|Upper teeth go straight down to the ground. The idea is that the new ones will grow in straight.
+¿Qué hacen los niños japoneses cuando se les cae un diente de abajo?|Lanzarlo hacia arriba|Enterrarlo en el jardín|Guardarlo en una cajita de plata|Dárselo a su maestro|Los de arriba se tiran hacia el suelo. La idea es que los nuevos salgan rectos.
+Tooth_fairy
+In Mali, children throw a baby tooth into the chicken coop. What do they get next day?|A chicken|Two eggs|A whistle|A new tooth of gold|Compared with a coin under the pillow, it’s hard to beat.
+En Malí, los niños tiran el diente de leche al gallinero. ¿Qué reciben al día siguiente?|Una gallina|Dos huevos|Un silbato|Un diente de oro|Comparado con una moneda bajo la almohada, no hay color.
+Tooth_fairy
+Where do Afrikaans-speaking children in South Africa leave a lost tooth?|In a shoe|In a flowerpot|In a glass of milk|Under a stone|The Tooth Mouse takes it and leaves money.
+¿Dónde dejan el diente los niños de familias que hablan afrikáans en Sudáfrica?|En un zapato|En una maceta|En un vaso de leche|Debajo de una piedra|El Ratón de los Dientes se lo lleva y deja dinero.
+List_of_gestures
+Where should you avoid making the OK sign with your thumb and finger?|In Brazil|In Canada|In South Korea|In New Zealand|There, and in Turkey, it’s considered obscene. A smile will do.
+¿En qué país conviene no hacer el gesto de OK con el pulgar y el índice?|En Brasil|En Canadá|En Corea del Sur|En Nueva Zelanda|Allí, y también en Turquía, se considera obsceno. Con una sonrisa basta.
+List_of_gestures
+In the United Kingdom, what makes the V sign rude?|Showing the back of your hand|Using your left hand|Doing it with both hands|Moving your fingers|With the palm facing out it’s peace or victory. Turn it round and you’ll need to apologise.
+En el Reino Unido, ¿qué convierte en un insulto el gesto de la uve con los dedos?|Enseñar el dorso de la mano|Hacerlo con la izquierda|Hacerlo con las dos manos|Mover los dedos|Con la palma hacia fuera es paz o victoria. Dale la vuelta y te tocará pedir perdón.
+List_of_gestures
+How can you say yes in the Philippines without opening your mouth?|By raising your eyebrows|By closing your eyes|By touching your nose|By pulling your ear|It’s very common, and it saves a lot of talking.
+¿Cómo se puede decir que sí en Filipinas sin abrir la boca?|Levantando las cejas|Cerrando los ojos|Tocándose la nariz|Tirándose de la oreja|Es muy habitual, y ahorra mucha conversación.
+List_of_gestures
+In Brazil and Portugal, what are charms in the shape of a fist with the thumb between the fingers for?|Good luck|Sleeping better|Finding lost keys|Scaring off mice|In some other countries the gesture is obscene, so check before you give one.
+En Brasil y Portugal, ¿para qué sirven los amuletos con forma de puño y el pulgar entre los dedos?|Para dar buena suerte|Para dormir mejor|Para encontrar las llaves|Para espantar ratones|Es la figa. En otros países ese gesto es obsceno, así que entérate antes de regalarla.
 #history
 Gregorian_calendar
 In 1582, which day came after Thursday 4 October in Spain and Italy?|Friday 15 October|Friday 5 October|Thursday 4 October again|Monday 1 November|The new Gregorian calendar skipped ten days to catch up with the sun.
@@ -492,4 +567,125 @@ Who are volcanoes named after?|The Roman god of fire|A Sicilian shepherd|A Greek
 Tsunami
 What does “tsunami” literally mean in Japanese?|Harbour wave|Angry sea|Great noise|Moving mountain|Out at sea the wave can go unnoticed. It grows when it gets near the coast.
 ¿Qué significa literalmente «tsunami» en japonés?|Ola de puerto|Mar enfadado|Gran ruido|Montaña que anda|En alta mar la ola puede pasar desapercibida. Crece al acercarse a la costa.
+#sports
+Marathon
+Which Olympics gave the marathon the distance it has today?|London 1908|Athens 1896|Paris 1924|Berlin 1936|It was made the standard in 1921. Until then, every race was more or less as long as it liked.
+¿De qué Juegos Olímpicos viene la distancia que tiene hoy el maratón?|De los de Londres 1908|De los de Atenas 1896|De los de París 1924|De los de Berlín 1936|Se fijó como oficial en 1921. Hasta entonces, cada carrera medía más o menos lo que quería.
+Marathon
+In which city’s marathon do you run across two continents?|Istanbul|Cairo|Moscow|Panama City|It’s the only one. You cross from one to the other without showing a passport.
+¿En qué ciudad se corre un maratón que pasa por dos continentes?|En Estambul|En El Cairo|En Moscú|En Ciudad de Panamá|Es el único. Pasas de uno a otro sin enseñar el pasaporte.
+Marathon
+Who or what completed a marathon’s distance on Mars in 2015?|A rover|An astronaut|A drone|A robot dog|It was Opportunity, and it wasn’t going for a record.
+¿Quién completó en Marte la distancia de un maratón en 2015?|Un vehículo explorador|Una astronauta|Un dron|Un perro robot|Fue el Opportunity, y no iba a por el récord.
+Marathon
+How old was Fauja Singh when he covered a marathon and made history?|100|75|82|91|He was the first centenarian to officially complete the distance. What was your excuse?
+¿Qué edad tenía Fauja Singh cuando hizo historia completando un maratón?|100|75|82|91|Fue el primer centenario en completar oficialmente la distancia. ¿Cuál era tu excusa?
+Basketball
+What kind of ball was basketball first played with?|A football|A rugby ball|A medicine ball|A tennis ball|The special ball came later. So did the hole in the basket.
+¿Con qué balón se jugó al principio al baloncesto?|Con uno de fútbol|Con uno de rugby|Con uno medicinal|Con una pelota de tenis|El balón propio llegó más tarde. El agujero de la canasta, también.
+Basketball
+What was wrong with the very first basketball baskets?|They had a bottom|They were too low|They were square|They moved|They were peach baskets. Later the bottom was cut out so that the ball could be poked down with a stick.
+¿Qué problema tenían las primeras canastas de baloncesto?|Tenían fondo|Estaban demasiado bajas|Eran cuadradas|Se movían|Eran cestas de melocotones. Luego les quitaron el fondo para sacar el balón empujándolo con un palo.
+Basketball
+How did the first official basketball game end?|1–0|21–19|50–48|0–0|There was just one basket, from over seven metres out. The crowd must have gone wild.
+¿Cómo acabó el primer partido oficial de baloncesto?|1-0|21-19|50-48|0-0|Hubo una sola canasta, desde más de siete metros. El público tuvo que volverse loco.
+Basketball
+How many times were the last moments of the 1972 Olympic basketball final replayed?|Three|None|Once|Six|In the end the Soviet Union beat the United States.
+¿Cuántas veces se repitió el final de la final olímpica de baloncesto de 1972?|Tres|Ninguna|Una|Seis|Al final ganó la Unión Soviética a Estados Unidos.
+FIFA_World_Cup
+Which is the only team to have played in every men’s football World Cup?|Brazil|Germany|Italy|Argentina|Every other team has watched at least one of them on the sofa.
+¿Cuál es la única selección que ha jugado todos los Mundiales masculinos de fútbol?|Brasil|Alemania|Italia|Argentina|Todas las demás han visto al menos uno desde el sofá.
+FIFA_World_Cup
+Who won the 2026 men’s football World Cup?|Spain|France|Brazil|Argentina|It was their second title, sixteen years after the first.
+¿Quién ganó el Mundial masculino de fútbol de 2026?|España|Francia|Brasil|Argentina|Fue su segundo título, dieciséis años después del primero.
+FIFA_World_Cup
+Which country won the first football World Cup, in 1930?|Uruguay|Brazil|Italy|England|They were at home too: they beat Argentina 4–2 in Montevideo.
+¿Qué país ganó el primer Mundial de fútbol, en 1930?|Uruguay|Brasil|Italia|Inglaterra|Y además en casa: ganó 4-2 a Argentina en Montevideo.
+FIFA_World_Cup
+What happened to the original World Cup trophy in 1983?|It was stolen|It melted in a fire|It sank with a ship|It was swapped for a copy by mistake|It has never been found.
+¿Qué le pasó al trofeo original del Mundial en 1983?|Lo robaron|Se fundió en un incendio|Se hundió con un barco|Lo cambiaron por una copia sin querer|No ha aparecido nunca.
+FIFA_World_Cup
+Who has scored the most goals in men’s World Cups?|Kylian Mbappé|Pelé|Miroslav Klose|Diego Maradona|He’s on 22, from the 2018, 2022 and 2026 tournaments.
+¿Quién ha marcado más goles en los Mundiales masculinos?|Kylian Mbappé|Pelé|Miroslav Klose|Diego Maradona|Lleva 22, entre los torneos de 2018, 2022 y 2026.
+Olympic_Games
+What did the first known Olympic champion do for a living?|He was a cook|He was a soldier|He was a priest|He was a shepherd|He was called Coroebus and came from the city of Elis.
+¿A qué se dedicaba el primer campeón olímpico que se conoce?|Era cocinero|Era soldado|Era sacerdote|Era pastor|Se llamaba Corebo y era de la ciudad de Elis.
+Olympic_Games
+Which country usually enters first at the Olympic opening ceremony?|Greece|The host|France|Afghanistan|It’s a nod to the ancient Games.
+¿Qué país suele entrar primero en la ceremonia de apertura de los Juegos Olímpicos?|Grecia|El anfitrión|Francia|Afganistán|Es un guiño a los Juegos de la Antigüedad.
+Olympic_Games
+In which city did 400 athletes compete in 1960 in what became the first Paralympics?|Rome|Tokyo|Helsinki|Melbourne|Ludwig Guttmann, a doctor, brought them there.
+¿En qué ciudad compitieron en 1960 los 400 deportistas de los que serían los primeros Juegos Paralímpicos?|En Roma|En Tokio|En Helsinki|En Melbourne|Los llevó hasta allí el médico Ludwig Guttmann.
+Summer_Olympic_Games
+Which is the only country to have won gold at every Summer Olympics?|Great Britain|The United States|France|Greece|At some Games it was a close thing, but there was always one.
+¿Cuál es el único país que ha ganado algún oro en todos los Juegos de verano?|Gran Bretaña|Estados Unidos|Francia|Grecia|En algunos fue por los pelos, pero siempre cayó uno.
+Summer_Olympic_Games
+In which city did women first officially take part in the Olympics?|Paris, in 1900|Athens, in 1896|London, in 1908|Amsterdam, in 1928|There were 22 of them, in five sports.
+¿En qué ciudad participaron oficialmente las mujeres por primera vez en los Juegos Olímpicos?|En París, en 1900|En Atenas, en 1896|En Londres, en 1908|En Ámsterdam, en 1928|Fueron 22, en cinco deportes.
+Summer_Olympic_Games
+How many gold medals did Michael Phelps win in Beijing in 2008?|Eight|Five|Six|Eleven|It’s the record for a single Games. He’d need a wide shelf.
+¿Cuántos oros ganó Michael Phelps en Pekín en 2008?|Ocho|Cinco|Seis|Once|Es el récord en unos mismos Juegos. Le haría falta una buena estantería.
+Summer_Olympic_Games
+Which was the first city to host the Summer Olympics twice?|Paris|London|Athens|Los Angeles|In 1900 and 1924. In 2024 it did it again, 100 years later.
+¿Cuál fue la primera ciudad que organizó dos veces los Juegos de verano?|París|Londres|Atenas|Los Ángeles|En 1900 y en 1924. En 2024 repitió, cien años después.
+Olympic_Games
+Jim Thorpe’s Olympic medals were taken away. How did the story end?|They were given back after his death|He won them again|He sold them|They were lost in the post|They were restored in 1983. He never got to see it.
+A Jim Thorpe le quitaron sus medallas olímpicas. ¿Cómo acabó la historia?|Se las devolvieron después de muerto|Las volvió a ganar|Las vendió|Se perdieron en el correo|Se las restituyeron en 1983. Él no llegó a verlo.
+Tennis
+What were early tennis balls stuffed with?|Feathers|Sand|Rice|Cork|Strips of cloth were stitched together around them.
+¿De qué estaban rellenas las primeras pelotas de tenis?|De plumas|De arena|De arroz|De corcho|Iban envueltas en tiras de tela cosidas.
+Tennis
+What do players at Wimbledon have to wear?|Mostly white|Something green|A hat|Long socks|Andre Agassi stayed away for three years, partly because the tournament was so traditional.
+¿Cómo hay que vestir para jugar en Wimbledon?|Casi todo de blanco|Con algo verde|Con gorra|Con calcetines largos|Andre Agassi se pasó tres años sin ir, entre otras cosas por lo tradicional que era el torneo.
+Tennis
+Who is the first tennis player in history known by name?|A king of France|An English duchess|A Spanish monk|A Roman soldier|He’s Louis X. We know he played because of the accounts of his death.
+¿Quién es el primer tenista de la historia del que se sabe el nombre?|Un rey de Francia|Una duquesa inglesa|Un monje español|Un soldado romano|Es Luis X. Se sabe que jugaba por los relatos de su muerte.
+Sumo
+Who isn’t allowed into a professional sumo ring?|Women|Foreigners|Left-handed people|Anyone under 90 kilos|They can’t compete in professional sumo either.
+¿Quién no puede entrar en un ring de sumo profesional?|Las mujeres|Los extranjeros|Los zurdos|Quien pese menos de 90 kilos|Tampoco pueden competir en el sumo profesional.
+Tour_de_France
+Why was the Tour de France created?|To sell newspapers|To test new roads|To celebrate a wedding|To recruit soldiers|The paper was L’Auto, and it wanted more readers.
+¿Para qué se creó el Tour de Francia?|Para vender periódicos|Para probar carreteras nuevas|Para celebrar una boda|Para reclutar soldados|El periódico era L’Auto, que quería más lectores.
+Tour_de_France
+Why is the leader’s jersey in the Tour de France yellow?|A newspaper was printed on yellow paper|It was the founder’s lucky colour|It was the cheapest cloth|For the sunflowers by the road|The paper was L’Auto, the one that organised the race. Advertising has never been subtle.
+¿Por qué es amarillo el maillot del líder del Tour?|Por el papel de un periódico|Era el color de la suerte del fundador|Era la tela más barata|Por los girasoles del camino|El periódico era L’Auto, que organizaba la carrera y se imprimía en papel amarillo. La publicidad nunca ha sido sutil.
+Tour_de_France
+In the Tour de France, who was nicknamed the “red lantern”?|The rider in last place|The leader|The oldest rider|The race doctor|Like the red light at the back of a vehicle. Some even carried one under the saddle.
+En el Tour de Francia, ¿a quién se apodaba «farolillo rojo»?|Al último de la clasificación|Al líder|Al corredor más viejo|Al médico de la carrera|Como la luz roja que llevan detrás los vehículos. Alguno llegó a llevar una debajo del sillín.
+Tour_de_France
+What was the margin in the closest Tour de France ever, in 1989?|8 seconds|1 second|2 minutes|15 minutes|Greg LeMond won it in the final time trial.
+¿Por cuánto se decidió el Tour de Francia más ajustado, el de 1989?|Por 8 segundos|Por 1 segundo|Por 2 minutos|Por 15 minutos|Lo ganó Greg LeMond en la última contrarreloj.
+Golf
+Which sport did an astronaut play on the Moon in 1971?|Golf|Tennis|Baseball|Petanque|It was Alan Shepard, on Apollo 14. Nobody has ever found a bigger bunker.
+¿A qué deporte jugó un astronauta en la Luna en 1971?|Al golf|Al tenis|Al béisbol|A la petanca|Fue Alan Shepard, en el Apolo 14. No se conoce un búnker más grande.
+Golf
+Why did King James II of Scotland ban golf in 1457?|It distracted people from archery|It ruined the grass|It was played on Sundays|He kept losing|Archery was useful in a war. Getting a ball into a hole, less so.
+¿Por qué prohibió el golf el rey Jacobo II de Escocia en 1457?|Distraía del tiro con arco|Estropeaba la hierba|Se jugaba en domingo|Perdía siempre|El arco servía para la guerra. Meter una bola en un agujero, no tanto.
+Golf
+In which country is the world’s oldest golf course?|Scotland|China|The Netherlands|Ireland|It’s Musselburgh Links, where people were already playing by 1672.
+¿En qué país está el campo de golf más antiguo del mundo?|En Escocia|En China|En los Países Bajos|En Irlanda|Es el de Musselburgh Links, donde ya se jugaba en 1672.
+Golf
+In golf, what’s it called when you finish a hole four strokes under par?|A condor|An eagle|A dodo|A swan|Only five have been verified, and none in a professional tournament.
+En golf, ¿cómo se llama acabar un hoyo con cuatro golpes menos que el par?|Cóndor|Águila|Dodo|Cisne|Solo se han comprobado cinco, y ninguno en un torneo profesional.
+Badminton
+Which racquet sport is the fastest?|Badminton|Tennis|Squash|Table tennis|It’s because of how fast the shuttlecock flies off. A smash has been measured at 426 kilometres an hour.
+¿Cuál es el deporte de raqueta más rápido?|El bádminton|El tenis|El squash|El tenis de mesa|Es por la velocidad a la que sale el volante. Se ha medido un remate a 426 kilómetros por hora.
+Badminton
+What is badminton named after?|A country house|A general|A kind of duck|A brand of soap|It’s Badminton House, the Duke of Beaufort’s home in Gloucestershire.
+¿De dónde viene el nombre del bádminton?|De una mansión|De un general|De un tipo de pato|De una marca de jabón|Es Badminton House, la casa del duque de Beaufort en Gloucestershire.
+Badminton
+How many feathers does a traditional shuttlecock have?|16|8|12|24|They overlap to make the cone.
+¿Cuántas plumas lleva un volante de bádminton tradicional?|16|8|12|24|Van solapadas y forman el cono.
+Volleyball
+Which sport was first called “mintonette”?|Volleyball|Handball|Table tennis|Netball|The name came from badminton. Luckily someone noticed what the players were doing with the ball.
+¿Qué deporte se llamó al principio «mintonette»?|El voleibol|El balonmano|El tenis de mesa|El hockey|El nombre venía del bádminton. Por suerte, alguien se fijó en lo que se hacía con el balón.
+Volleyball
+Which group took to volleyball early and played it in their clubs in the 1920s?|Nudists|Vegetarians|Firefighters|Chess players|It needs very little equipment.
+¿Qué grupo se aficionó pronto al voleibol y lo jugaba en sus clubes en los años veinte?|Los nudistas|Los vegetarianos|Los bomberos|Los ajedrecistas|Hace falta muy poco equipo.
+Volleyball
+In Brazil, which series is a very high beach volleyball serve named after?|Star Trek|The Simpsons|Dallas|Batman|They call it Jornada nas Estrelas. The ball takes its time to come back down.
+En Brasil, ¿qué serie da nombre a un saque altísimo de vóley playa?|Star Trek|Los Simpson|Dallas|Batman|Lo llaman Jornada nas Estrelas. El balón se toma su tiempo para bajar.
+Tour_de_France
+What did the founder of the Tour de France say about the 1904 race?|That it would be the last|That it was too short|That he had won it|That it needed more hills|It was only the second one. It’s still going.
+¿Qué dijo el fundador del Tour de Francia sobre la edición de 1904?|Que sería la última|Que era demasiado corta|Que la había ganado él|Que le faltaban montañas|Era solo la segunda. Y ahí sigue.
 `;

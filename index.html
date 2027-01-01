@@ -96,13 +96,16 @@ es:{title:'¿Quién lo dice?',desc:'Elige tus temas y contesta diez preguntas. C
  note:'Las preguntas que ya has contestado no vuelven hasta que acabas las demás del tema. ¿Has visto un fallo? Mira la fuente que hay debajo de la respuesta.'}};
 // Topics, in the order of the home page. Each needs its #block in questions.js. The drawings work like the ones in ink.js.
 const TOPICS={
-customs:['Customs','Costumbres','M22 12H42V18Q58 24 58 34 58 46 42 50V56H22V50Q6 46 6 34 6 24 22 18Z','M32 12V4M22 18V50M42 18V50M32 18V50M32 56V64'],
+customs:['Customs by country','Costumbres de países','M22 12H42V18Q58 24 58 34 58 46 42 50V56H22V50Q6 46 6 34 6 24 22 18Z','M32 12V4M22 18V50M42 18V50M32 18V50M32 56V64'],
 history:['History','Historia','M6 22 32 6 58 22V28H6ZM12 28H22V50H12ZM27 28H37V50H27ZM42 28H52V50H42ZM6 50H58V58H6Z',''],
 philosophy:['Philosophy','Filosofía','M22 60V48Q8 42 8 26 10 6 32 6 52 6 54 24L60 34 54 37V46Q52 51 42 49V60Z','M26 22Q26 14 33 14 41 15 40 22 39 27 33 29V34M33 41V42'],
 science:['Science','Ciencia','M24 6H40V24L56 50Q60 58 50 58H14Q4 58 8 50L24 24Z','M20 6H44M17 38H47M26 48H27M37 45H38'],
 animals:['Animals','Animales','M32 30Q44 30 50 44 54 58 42 58 36 54 32 54 28 54 22 58 10 58 14 44 20 30 32 30ZM10 22A6 8 0 1 1 10 38 6 8 0 1 1 10 22ZM54 22A6 8 0 1 1 54 38 6 8 0 1 1 54 22ZM23 6A6 9 0 1 1 23 24 6 9 0 1 1 23 6ZM41 6A6 9 0 1 1 41 24 6 9 0 1 1 41 6Z',''],
 food:['Food and drink','Comida y bebida','M4 30H60Q58 50 44 54V60H20V54Q6 50 4 30Z','M30 28 46 4M40 28 58 8M16 22Q12 17 16 12 20 7 16 2'],
 art:['Art and music','Arte y música','M32 6Q60 6 60 30 60 42 48 40 38 39 40 48 42 58 32 58 4 58 4 32 4 6 32 6Z','M18 26A3 3 0 1 0 18.1 26M30 16A3 3 0 1 0 30.1 16M45 21A3 3 0 1 0 45.1 21M17 41A3 3 0 1 0 17.1 41'],
+sports:['Sports','Deportes','M32 4A28 28 0 1 1 32 60 28 28 0 1 1 32 4Z','M32 20 43 28 39 41H25L21 28ZM32 20V5M43 28 58 24M39 41 48 54M25 41 16 54M21 28 6 24'],
+trades:['Trades and DIY','Oficios y bricolaje','M6 8H44Q56 8 58 22H46V26H36V22H6ZM22 22H34V60H22Z','M22 34H34'],
+myths:['Myths and legends','Mitos y leyendas','M34 4 44 20Q58 28 56 40L46 44 42 38 30 40Q40 48 38 60H8Q4 34 16 20Z','M34 4 52 2 44 20M38 26H39M16 20Q10 34 16 46'],
 words:['Words','Palabras','M6 6H58V44H30L16 58V44H6Z','M23 36 32 14 41 36M26 29H38']};
 const name=k=>TOPICS[k][L==='es'?1:0];
 const icon=k=>`<svg viewBox="-4 -4 74 74" aria-hidden="true"><path d="${TOPICS[k][2]}" fill="#ff4f7b" fill-rule="evenodd" transform="translate(4 4)"/><path d="${TOPICS[k][2]}${TOPICS[k][3]}" fill="none" stroke="#1f49d8" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
