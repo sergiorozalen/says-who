@@ -431,4 +431,65 @@ What are Georges Seurat’s pictures made of, seen close up?|Dots of colour|Stra
 The_Four_Seasons_(Vivaldi)
 What did Vivaldi publish along with The Four Seasons?|Sonnets|Recipes|Maps|Drawings|The poems describe what you’re hearing: birds, storms, a barking dog. He may have written them himself.
 ¿Qué publicó Vivaldi junto con Las cuatro estaciones?|Sonetos|Recetas|Mapas|Dibujos|Los poemas cuentan lo que suena: pájaros, tormentas, un perro que ladra. Puede que los escribiera él.
+#words
+Robot
+Which language does the word “robot” come from?|Czech|Latin|German|Japanese|From robota, forced labour. It first appeared in a play by Karel Čapek in 1920.
+¿De qué idioma viene la palabra «robot»?|Del checo|Del latín|Del alemán|Del japonés|De robota, trabajo forzado. Apareció por primera vez en una obra de teatro de Karel Čapek, en 1920.
+Arabic_language_influence_on_the_Spanish_language
+Spanish speakers say “ojalá” when they hope for something. Where does it come from?|Arabic|Latin|Basque|Greek|From an expression that means “if God wills”. Arabic left thousands of words in Spanish.
+¿De qué idioma viene «ojalá»?|Del árabe|Del latín|Del euskera|Del griego|De una expresión que significa «si Dios quiere». El árabe dejó miles de palabras en español.
+Esperanto
+What does “Esperanto” mean in Esperanto?|One who hopes|Language of all|New word|Without borders|It was the pen name of its inventor, the eye doctor L. L. Zamenhof, who published it in 1887.
+¿Qué significa «esperanto» en esperanto?|El que tiene esperanza|Lengua de todos|Palabra nueva|Sin fronteras|Era el seudónimo de su inventor, el oculista L. L. Zamenhof, que lo publicó en 1887.
+Alphabet
+Where does the word “alphabet” come from?|The first two Greek letters|A Roman emperor|A city in Egypt|The Latin for “writing”|Alpha and beta. It’s like calling it “the AB”.
+¿De dónde viene la palabra «alfabeto»?|De las dos primeras letras griegas|De un emperador romano|De una ciudad de Egipto|De «escritura» en latín|De alfa y beta. Es lo mismo que decir «abecé».
+Silbo_Gomero
+How do people on La Gomera, in the Canary Islands, talk across the ravines?|They whistle|They drum|They wave flags|They use mirrors|The whistles copy the sounds of Spanish and can be heard kilometres away. Children learn it at school.
+¿Cómo se habla en La Gomera de un barranco a otro?|Silbando|Con tambores|Con banderas|Con espejos|El silbo imita los sonidos del español y se oye a kilómetros. Los niños lo aprenden en el colegio.
+Quarantine
+Which number is hiding in the word “quarantine”?|40|4|14|400|From quarantena, forty days in Venetian: how long ships had to wait before anyone could land.
+¿Qué número se esconde en la palabra «cuarentena»?|El 40|El 4|El 14|El 400|Eran los cuarenta días que los barcos tenían que esperar en Venecia antes de desembarcar.
+Dinosaur
+What does “dinosaur” mean in Greek?|Terrible lizard|Giant bird|Ancient beast|Stone dragon|Richard Owen came up with the name in 1842. He meant it more as “awesome” than as “frightening”.
+¿Qué significa «dinosaurio» en griego?|Lagarto terrible|Pájaro gigante|Bestia antigua|Dragón de piedra|El nombre se le ocurrió a Richard Owen en 1842. Lo decía más por grandioso que por espantoso.
+Basque_language
+Which languages is Basque related to?|None that we know of|Spanish and French|Irish and Welsh|Finnish and Hungarian|It’s a language isolate, and it was there before the Romans brought Latin.
+¿Con qué lenguas está emparentado el euskera?|Con ninguna conocida|Con el español y el francés|Con el irlandés y el galés|Con el finés y el húngaro|Es una lengua aislada, y ya estaba allí antes de que los romanos trajeran el latín.
+At_sign
+In Spanish, @ is called “arroba”. What was an arroba before email?|A unit of weight|A coin|A kind of knot|A wine jug|It was 25 pounds. The word comes from the Arabic for “the quarter”.
+Antes del correo electrónico, ¿qué era una arroba?|Una medida de peso|Una moneda|Un tipo de nudo|Una jarra de vino|Equivalía a 25 libras. La palabra viene de «la cuarta parte» en árabe.
+List_of_languages_by_number_of_native_speakers
+Which language has the most native speakers?|Mandarin Chinese|English|Spanish|Hindi|Spanish comes second. English only wins when you count the people who learned it later.
+¿Qué idioma tiene más hablantes nativos?|El chino mandarín|El inglés|El español|El hindi|El español es el segundo. El inglés solo gana si se cuenta a quienes lo aprendieron después.
+Avocado
+Which language gave us the word “avocado”?|Nahuatl, the language of the Aztecs|Quechua, the language of the Incas|Tupi, from Brazil|Hawaiian|From āhuacatl. Spanish speakers turned it into aguacate, and English did the rest.
+¿Qué idioma nos dio la palabra «aguacate»?|El náhuatl, la lengua de los aztecas|El quechua, la lengua de los incas|El tupí, de Brasil|El hawaiano|Viene de āhuacatl. Es el mismo origen que tiene avocado en inglés.
+Letter_frequency
+Which is the most used letter in written English?|E|A|T|S|In Spanish it’s E as well, with A close behind.
+¿Cuál es la letra más usada en inglés escrito?|La E|La A|La T|La S|En español también gana la E, con la A muy cerca.
+OK
+“OK” began as a joke in an American newspaper in 1839. What did it stand for?|Oll korrect|Old Kentucky|Our king|Only kidding|Misspelling “all correct” was the fashion in Boston. A president’s election campaign did the rest.
+«OK» empezó como una broma en un periódico de Estados Unidos en 1839. ¿Qué significaba?|Oll korrect|Old Kentucky|Our king|Only kidding|En Boston estaba de moda escribir mal a propósito, en este caso all correct, «todo correcto».
+Braille
+How many dots can a letter have at most in traditional Braille?|6|4|8|9|Louis Braille was 15 when he developed it, in 1824, from an earlier touch code called night writing.
+¿Cuántos puntos puede tener como máximo una letra en el braille tradicional?|6|4|8|9|Louis Braille tenía 15 años cuando lo creó, en 1824, a partir de un código táctil llamado escritura nocturna.
+Languages_of_Papua_New_Guinea
+Which country has the most languages?|Papua New Guinea|India|China|Nigeria|There are more than 800. It’s the most linguistically diverse country in the world.
+¿Qué país tiene más idiomas?|Papúa Nueva Guinea|India|China|Nigeria|Hay más de 800. Es el país con más diversidad lingüística del mundo.
+Algorithm
+What is the word “algorithm” named after?|A mathematician|A Greek island|A river|A card game|It’s Al-Khwarizmi, from the 9th century. In Latin his name was written algoritmi.
+¿De dónde viene la palabra «algoritmo»?|Del nombre de un matemático|De una isla griega|De un río|De un juego de cartas|Es Al-Juarismi, del siglo IX. En latín escribían su nombre algoritmi.
+Boustrophedon
+Some ancient texts are written “as the ox ploughs”. What does that mean?|Each line changes direction|The letters have horns|They were pressed into mud|They go from bottom to top|One line goes from left to right and the next from right to left, like an ox turning at the end of the field.
+Algunos textos antiguos están escritos «como ara el buey». ¿Qué significa eso?|Cada línea cambia de sentido|Las letras tienen cuernos|Se grababan en el barro|Van de abajo arriba|Una línea va de izquierda a derecha y la siguiente, de derecha a izquierda, como el buey al final del campo.
+Ampersand
+Which word is hidden in the drawing of the & sign?|The Latin “et”|The Greek “kai”|The English “and”|The French “avec”|It started as an E and a T joined together. Et means “and”.
+¿Qué palabra se esconde en el dibujo del signo &?|La latina et|La griega kai|La inglesa and|La francesa avec|Empezó siendo una E y una T unidas. Et significa «y».
+Volcano
+Who are volcanoes named after?|The Roman god of fire|A Sicilian shepherd|A Greek giant|A king of Pompeii|He’s Vulcan, and the name came by way of Vulcano, an island off Sicily.
+¿De quién viene el nombre de los volcanes?|Del dios romano del fuego|De un pastor siciliano|De un gigante griego|De un rey de Pompeya|Es Vulcano, y el nombre pasó por la isla de Vulcano, junto a Sicilia.
+Tsunami
+What does “tsunami” literally mean in Japanese?|Harbour wave|Angry sea|Great noise|Moving mountain|Out at sea the wave can go unnoticed. It grows when it gets near the coast.
+¿Qué significa literalmente «tsunami» en japonés?|Ola de puerto|Mar enfadado|Gran ruido|Montaña que anda|En alta mar la ola puede pasar desapercibida. Crece al acercarse a la costa.
 `;
