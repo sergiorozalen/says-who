@@ -370,4 +370,65 @@ What is injera, the bread on every Ethiopian table, traditionally made from?|Tef
 Umami
 Which taste did a Japanese scientist identify in 1908?|Umami|Bitter|Sour|Spicy|Kikunae Ikeda found it in the seaweed broth his soup was made with.
 ¿Qué sabor identificó un científico japonés en 1908?|El umami|El amargo|El ácido|El picante|Kikunae Ikeda lo encontró en el caldo de alga que se usaba para la sopa.
+#art
+Mona_Lisa
+Who stole the Mona Lisa in 1911?|A man who had worked at the Louvre|Pablo Picasso|A German spy|A pair of art students|Vincenzo Peruggia hid it in his flat for two years. Picasso was questioned, though.
+¿Quién robó la Gioconda en 1911?|Un hombre que había trabajado en el Louvre|Pablo Picasso|Un espía alemán|Dos estudiantes de arte|Vincenzo Peruggia la escondió dos años en su piso. A Picasso, eso sí, lo interrogaron.
+Guernica_(Picasso)
+What was Picasso’s Guernica painted for?|A world’s fair in Paris|A church in Bilbao|A museum in New York|A private collector|It hung in the Spanish pavilion in 1937, a few months after the bombing. It didn’t go to Spain until 1981.
+¿Para qué pintó Picasso el Guernica?|Para una exposición internacional en París|Para una iglesia de Bilbao|Para un museo de Nueva York|Para un coleccionista privado|Se colgó en el pabellón español en 1937, pocos meses después del bombardeo. No llegó a España hasta 1981.
+Symphony_No._9_(Beethoven)
+Which of Beethoven’s symphonies ends with a choir?|The Ninth|The Third|The Fifth|The Sixth|He was almost completely deaf at the premiere in 1824, and someone had to turn him round to see the applause.
+¿Qué sinfonía de Beethoven acaba con un coro?|La novena|La tercera|La quinta|La sexta|En el estreno, en 1824, estaba casi sordo del todo, y tuvieron que girarlo para que viera los aplausos.
+The_Starry_Night
+Where was Van Gogh staying when he painted The Starry Night?|In an asylum|In a lighthouse|In a monastery in Italy|At Gauguin’s house|It’s the view from his window in Saint-Rémy before sunrise. The village was his own addition.
+¿Dónde estaba Van Gogh cuando pintó La noche estrellada?|En un sanatorio mental|En un faro|En un monasterio de Italia|En casa de Gauguin|Es la vista desde su ventana de Saint-Rémy antes del amanecer. El pueblo lo añadió él.
+Love_is_in_the_Bin
+What happened to a Banksy picture just after it was sold in London in 2018?|It shredded itself|It was stolen|It turned out to be a print|It caught fire|The shredder was hidden in the frame and stopped halfway. Three years later it sold for far more.
+¿Qué le pasó a un cuadro de Banksy nada más venderse en Londres en 2018?|Se trituró solo|Lo robaron|Resultó ser una copia|Se incendió|La trituradora estaba escondida en el marco y se paró a la mitad. Tres años después se vendió por mucho más.
+The_Scream
+What nationality was Munch, who painted The Scream?|Norwegian|Danish|German|Austrian|He made several versions. He wrote that he’d sensed an infinite scream passing through nature at sunset.
+¿De qué país era Munch, el pintor de El grito?|De Noruega|De Dinamarca|De Alemania|De Austria|Hizo varias versiones. Escribió que, al atardecer, había sentido un grito infinito que atravesaba la naturaleza.
+David_(Michelangelo)
+What is Michelangelo’s David made of?|Marble|Bronze|Plaster|Granite|Two other sculptors had already started on the block and given up. It had been lying around for decades.
+¿De qué está hecho el David de Miguel Ángel?|De mármol|De bronce|De yeso|De granito|Otros dos escultores habían empezado con ese bloque y lo habían dejado. Llevaba décadas abandonado.
+4′33″
+What do the musicians play in John Cage’s 4′33″?|Nothing|One single note|The same bar 433 times|Whatever they like|The music is whatever you hear in the room for four minutes and thirty-three seconds.
+¿Qué tocan los músicos en 4′33″, de John Cage?|Nada|Una sola nota|El mismo compás 433 veces|Lo que quieran|La música es lo que se oiga en la sala durante cuatro minutos y treinta y tres segundos.
+Antonio_Stradivari
+What is Antonio Stradivari famous for making?|Violins|Pianos|Church bells|Flutes|He worked in Cremona, in Italy. About 650 of his instruments survive.
+¿Por qué instrumentos es famoso Antonio Stradivari?|Por los violines|Por los pianos|Por las campanas|Por las flautas|Trabajaba en Cremona, en Italia. Se conservan unos 650 de sus instrumentos.
+Piano
+“Piano” is short for pianoforte. What does that mean in Italian?|Soft and loud|Black and white|Big and strong|Hammer and string|Unlike on a harpsichord, the harder you press the keys, the louder it sounds.
+«Piano» viene de pianoforte. ¿Qué significa en italiano?|Suave y fuerte|Blanco y negro|Grande y pesado|Martillo y cuerda|A diferencia del clavecín, cuanto más fuerte pulsas las teclas, más fuerte suena.
+The_Great_Wave_off_Kanagawa
+What can you see in the distance in Hokusai’s Great Wave?|Mount Fuji|A temple|A whale|The full moon|The print belongs to a series called Thirty-six Views of Mount Fuji.
+¿Qué se ve al fondo en La gran ola de Hokusai?|El monte Fuji|Un templo|Una ballena|La luna llena|La estampa es de una serie llamada Treinta y seis vistas del monte Fuji.
+Girl_with_a_Pearl_Earring
+Who painted Girl with a Pearl Earring?|Johannes Vermeer|Rembrandt|Frans Hals|Jan van Eyck|Nobody knows who she was. She may have been nobody at all: it’s a tronie, a picture of a type and not a portrait.
+¿Quién pintó La joven de la perla?|Johannes Vermeer|Rembrandt|Frans Hals|Jan van Eyck|No se sabe quién era. Puede que nadie: es un tronie, la imagen de un tipo de persona y no un retrato.
+Violin
+How many strings does a violin usually have?|4|5|6|8|They’re tuned to G, D, A and E.
+¿Cuántas cuerdas tiene normalmente un violín?|4|5|6|8|Se afinan en sol, re, la y mi.
+Frida_Kahlo
+What made Frida Kahlo take up painting seriously?|A bus accident|A trip to Paris|A lost bet|Her marriage|She was 18 and had to stay in bed for about three months. Her mother had a special easel made for her.
+¿Qué hizo que Frida Kahlo se dedicara a pintar?|Un accidente de autobús|Un viaje a París|Una apuesta perdida|Su boda|Tenía 18 años y pasó unos tres meses en la cama. Su madre le encargó un caballete especial.
+Bossa_nova
+In which city was bossa nova born?|Rio de Janeiro|Buenos Aires|Havana|Lisbon|It took shape in the late 1950s, in the south of the city.
+¿En qué ciudad nació la bossa nova?|En Río de Janeiro|En Buenos Aires|En La Habana|En Lisboa|Tomó forma a finales de los años cincuenta, en la zona sur de la ciudad.
+Fountain_(Duchamp)
+What did Marcel Duchamp send to an exhibition in 1917, signed “R. Mutt”?|A urinal|A bathtub|A shovel|A watering can|He called it Fountain. The organisers hid it from view, and now it’s one of the key works of its century.
+¿Qué mandó Marcel Duchamp a una exposición en 1917, firmado «R. Mutt»?|Un urinario|Una bañera|Una pala|Una regadera|Lo tituló Fuente. La organización lo escondió, y hoy es una de las obras clave de su siglo.
+Las_Meninas
+Who is standing at the easel in Velázquez’s Las Meninas?|Velázquez himself|The king|Goya|A monk|The king and queen appear too, but only in a small mirror at the back.
+¿Quién está delante del lienzo en Las meninas de Velázquez?|El propio Velázquez|El rey|Goya|Un monje|Los reyes también salen, pero solo en un espejito al fondo.
+Requiem_(Mozart)
+What is special about Mozart’s Requiem?|He died before finishing it|He wrote it at the age of six|It has no words|It lasts nine hours|Franz Xaver Süssmayr completed it. It had been ordered by a count who wanted to pass it off as his own.
+¿Qué tiene de particular el Réquiem de Mozart?|Murió sin terminarlo|Lo escribió con seis años|No tiene letra|Dura nueve horas|Lo completó Franz Xaver Süssmayr. Lo había encargado un conde que quería hacerlo pasar por suyo.
+Pointillism
+What are Georges Seurat’s pictures made of, seen close up?|Dots of colour|Straight lines|Scraps of newspaper|Fingerprints|Your eye mixes the colours from a distance. “Pointillism” began as a joke by the critics.
+¿De qué están hechos los cuadros de Georges Seurat, vistos de cerca?|De puntos de color|De líneas rectas|De recortes de periódico|De huellas de dedos|Los colores los mezcla tu ojo a distancia. «Puntillismo» empezó siendo una burla de los críticos.
+The_Four_Seasons_(Vivaldi)
+What did Vivaldi publish along with The Four Seasons?|Sonnets|Recipes|Maps|Drawings|The poems describe what you’re hearing: birds, storms, a barking dog. He may have written them himself.
+¿Qué publicó Vivaldi junto con Las cuatro estaciones?|Sonetos|Recetas|Mapas|Dibujos|Los poemas cuentan lo que suena: pájaros, tormentas, un perro que ladra. Puede que los escribiera él.
 `;
