@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Says Who?</title>
+<meta name="description" content="Pick your topics and answer ten questions. Every answer tells you why, and who says so.">
+<meta property="og:title" content="Says Who?">
+<meta property="og:description" content="Pick your topics and answer ten questions. Every answer tells you why, and who says so.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f3f5f1">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="ink.css">
+<style>
+main{max-width:680px;min-height:100vh;min-height:100dvh;margin:auto;padding:10px 20px 0;display:flex;flex-direction:column}
+[hidden]{display:none!important}
+#app{flex:1;display:flex;flex-direction:column}
+p{margin:0 0 12px}
+.top{display:flex;align-items:center;justify-content:space-between;min-height:48px;margin-bottom:10px}
+.brand{font:400 16px/1.2 var(--slab);text-decoration:none}
+#lang button{min-height:44px;padding:6px 8px;border:0;background:none;font-size:16px;font-weight:600}
+#lang [aria-pressed=true]{text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:4px;text-underline-offset:5px}
+h1{font-size:clamp(46px,14.6vw,96px);line-height:1;letter-spacing:-.02em;margin:6px 0 16px}
+h2{font-size:clamp(33px,9.4vw,52px);margin:10px 0 16px}
+h2:focus,.q:focus,#why:focus{outline:0}
+fieldset{border:0;margin:10px 0 0;padding:0}legend{padding:0 0 9px;font-weight:700}
+.topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-right:5px}
+@media(min-width:620px){.topics{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.topics label{position:relative}
+.topics input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.tile{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 7px;align-items:center;height:100%;min-height:78px;padding:9px 7px;border:2px solid var(--blue);border-radius:3px;background:var(--paper);font-weight:700;font-size:16px;line-height:1.15}
+.tile svg{width:44px;height:44px;grid-row:1/3}
+.tile b{align-self:end}.tile small{align-self:start;font-weight:500;font-size:15px}
+input:checked+.tile{background:var(--pink-tint);box-shadow:5px 5px 0 var(--blue)}
+input:checked+.tile::after{content:"✓"/"";position:absolute;top:-9px;right:-3px;width:26px;height:26px;border-radius:50%;background:var(--blue);color:#fff;font-size:16px;line-height:26px;text-align:center}
+input:focus-visible+.tile{outline:4px solid var(--pink);outline-offset:3px}
+@media(min-width:620px){.tile{grid-template-columns:1fr;gap:2px}.tile svg{width:56px;height:56px;grid-row:auto}}
+.stack{display:grid;gap:14px;margin-top:auto;padding:24px 5px 24px 0}
+nav{display:flex;align-items:center;gap:12px;min-height:52px}
+nav button{min-height:44px;padding:6px 14px;font-size:16px;border-width:2px}
+.dots{flex:1;display:flex;justify-content:flex-end;gap:5px}
+.dots i{width:15px;height:15px;border:2px solid var(--blue);border-radius:50%}
+.dots .ok{background:var(--blue)}.dots .no{border-color:var(--pink);background:linear-gradient(-45deg,transparent 40%,var(--pink) 40% 60%,transparent 60%)}
+.dots .now{box-shadow:0 0 0 4px var(--pink-tint);border-color:var(--pink)}
+/* The question is something somebody says: it comes in a speech bubble, printed twice like everything else. */
+.say{position:relative;margin:14px 6px 34px 0;padding:16px 18px 20px;border-radius:5px;background:var(--blue-tint)}
+.say::before{content:"";position:absolute;inset:0;transform:translate(6px,6px);border:3px solid var(--pink);border-radius:5px;mix-blend-mode:multiply;pointer-events:none}
+.say::after{content:"";position:absolute;top:calc(100% - 1px);left:34px;width:34px;height:26px;background:var(--blue-tint);clip-path:polygon(0 0,100% 0,12% 100%)}
+.topic{display:flex;align-items:center;gap:8px;margin:0 0 8px;font:400 27px/1 var(--hand);color:var(--blue)}.topic svg{width:34px;height:34px}
+.q{margin:0;font:400 clamp(23px,6.3vw,34px)/1.2 var(--slab);color:var(--ink);text-wrap:balance}
+.opts{display:grid;gap:10px}
+.opts button{display:flex;align-items:center;gap:10px;text-align:left;min-height:58px;border-width:2px;font-size:18px}
+.opts button:disabled{opacity:1;color:var(--ink)}
+.opts .dim{border-color:#9aa6d6}
+.opts .right{background:var(--blue);color:#fff!important;border-color:var(--blue)}
+.opts .right::after{content:"✓"/"";margin-left:auto;font-size:22px}
+.opts .wrong{border:2px solid var(--pink);background:var(--pink-tint)}
+.opts .wrong s{white-space:normal;text-decoration:line-through;text-decoration-color:var(--pink);text-decoration-thickness:4px}.opts .wrong s::after{content:none}
+#why{margin:22px 0 0;scroll-margin:12px}
+#why .verdict{font:400 34px/1.05 var(--hand);color:var(--blue);margin:0 0 6px}
+.who{font-size:17px}
+footer{position:sticky;bottom:0;margin:auto -20px 0;padding:14px 25px 18px 20px;background:var(--paper);display:grid}
+.score{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:22px 0 26px 6px}
+.score p{flex:1 1 190px;margin:0;font:400 32px/1.08 var(--hand);color:var(--blue)}
+ul{list-style:none;margin:0 0 18px;padding:0}li{padding:12px 0;border-top:2px solid #1f49d84d}
+li b{display:block;color:var(--blue)}
+h3{margin:12px 0 10px;font-size:19px}
+.note{font-size:16px}
+#more-games{min-height:231px}
+</style></head><body><main>
+<div id="app"></div>
+<div id="more-games"></div>
+</main>
+<script async src="https://iramala.com/games.js" onerror="document.getElementById('more-games').style.display='none'"></script>
+<script src="questions.js"></script>
+<script src="ink.js"></script>
+<script>{
+const $=i=>document.getElementById(i),app=$('app'),KEY='says-who-1',ROUND=10;
+// To rename the game: title here (twice), <title> and the og tags above, README.md and its entry in games.js.
+const T={
+en:{title:'Says Who?',desc:'Pick your topics and answer ten questions. Every answer tells you why, and who says so.',
+ lede:'Ten questions about <s>everything</s> <span class="hand">whatever you like.</span> Each answer comes with the reason, and with the source, in case you need to win an argument.',
+ pick:'Pick one topic or several',seen:(a,b)=>`${a} of ${b}`,
+ all:'Surprise me',go:'Ten questions',cont:'Carry on with this round',lang:'Language',menu:'Menu',
+ dots:(i,n)=>`Question ${i} of ${n}`,right:['That’s it.','Right.','You knew that.','Spot on.'],wrong:['Not quite.','No, but it sounded good.','Nope.','Now you know.'],
+ who:'Says who?',next:'Next question',last:'See how you did',
+ marks:['Well, now you know ten new things.','A few of those were hard. Honestly.','Half right. Nobody needs to know which half.','Very good. People will start asking you things.','Nearly perfect. Try not to be smug.','Perfect. Says who? Says you.'],
+ missed:'Worth another look',again:'Ten more',change:'Change topics',
+ note:'Questions you’ve answered don’t come back until you’ve been through the rest of the topic. Spotted a mistake? Check the source under the answer.'},
+es:{title:'¿Quién lo dice?',desc:'Elige tus temas y contesta diez preguntas. Cada respuesta te cuenta el porqué y quién lo dice.',
+ lede:'Diez preguntas sobre <s>todo</s> <span class="hand">lo que tú quieras.</span> Cada respuesta lleva su explicación y su fuente, por si tienes que ganar una discusión.',
+ pick:'Elige un tema o varios',seen:(a,b)=>`${a} de ${b}`,
+ all:'Sorpréndeme',go:'Diez preguntas',cont:'Seguir con esta partida',lang:'Idioma',menu:'Menú',
+ dots:(i,n)=>`Pregunta ${i} de ${n}`,right:['Eso es.','Correcto.','Esta te la sabías.','Exacto.'],wrong:['Casi.','No, pero sonaba bien.','Pues no.','Ya lo sabes para otra vez.'],
+ who:'¿Quién lo dice?',next:'Siguiente pregunta',last:'Ver cómo ha ido',
+ marks:['Bueno, ahora sabes diez cosas nuevas.','Algunas eran difíciles. De verdad.','La mitad bien. Nadie tiene por qué saber qué mitad.','Muy bien. Van a empezar a preguntarte cosas.','Casi perfecto. Intenta que no se te note.','Perfecto. ¿Quién lo dice? Tú.'],
+ missed:'Para repasar',again:'Otras diez',change:'Cambiar de temas',
+ note:'Las preguntas que ya has contestado no vuelven hasta que acabas las demás del tema. ¿Has visto un fallo? Mira la fuente que hay debajo de la respuesta.'}};
+// Topics, in the order of the home page. Each needs its #block in questions.js. The drawings work like the ones in ink.js.
+const TOPICS={
+customs:['Customs','Costumbres','M22 12H42V18Q58 24 58 34 58 46 42 50V56H22V50Q6 46 6 34 6 24 22 18Z','M32 12V4M22 18V50M42 18V50M32 18V50M32 56V64'],
+history:['History','Historia','M6 22 32 6 58 22V28H6ZM12 28H22V50H12ZM27 28H37V50H27ZM42 28H52V50H42ZM6 50H58V58H6Z',''],
+philosophy:['Philosophy','Filosofía','M22 60V48Q8 42 8 26 10 6 32 6 52 6 54 24L60 34 54 37V46Q52 51 42 49V60Z','M26 22Q26 14 33 14 41 15 40 22 39 27 33 29V34M33 41V42'],
+science:['Science','Ciencia','M24 6H40V24L56 50Q60 58 50 58H14Q4 58 8 50L24 24Z','M20 6H44M17 38H47M26 48H27M37 45H38'],
+animals:['Animals','Animales','M32 30Q44 30 50 44 54 58 42 58 36 54 32 54 28 54 22 58 10 58 14 44 20 30 32 30ZM10 22A6 8 0 1 1 10 38 6 8 0 1 1 10 22ZM54 22A6 8 0 1 1 54 38 6 8 0 1 1 54 22ZM23 6A6 9 0 1 1 23 24 6 9 0 1 1 23 6ZM41 6A6 9 0 1 1 41 24 6 9 0 1 1 41 6Z',''],
+food:['Food and drink','Comida y bebida','M4 30H60Q58 50 44 54V60H20V54Q6 50 4 30Z','M30 28 46 4M40 28 58 8M16 22Q12 17 16 12 20 7 16 2'],
+art:['Art and music','Arte y música','M32 6Q60 6 60 30 60 42 48 40 38 39 40 48 42 58 32 58 4 58 4 32 4 6 32 6Z','M18 26A3 3 0 1 0 18.1 26M30 16A3 3 0 1 0 30.1 16M45 21A3 3 0 1 0 45.1 21M17 41A3 3 0 1 0 17.1 41'],
+words:['Words','Palabras','M6 6H58V44H30L16 58V44H6Z','M23 36 32 14 41 36M26 29H38']};
+const name=k=>TOPICS[k][L==='es'?1:0];
+const icon=k=>`<svg viewBox="-4 -4 74 74" aria-hidden="true"><path d="${TOPICS[k][2]}" fill="#ff4f7b" fill-rule="evenodd" transform="translate(4 4)"/><path d="${TOPICS[k][2]}${TOPICS[k][3]}" fill="none" stroke="#1f49d8" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+
+// id: the English question.
+const ALL=[];{let topic,l=QUESTIONS.trim().split('\n');for(let i=0;i<l.length;)if(l[i][0]==='#')topic=l[i++].slice(1);else{
+ const cut=s=>{const p=s.split('|');return{q:p[0],a:p.slice(1,5),why:p[5]}},en=cut(l[i+1]);
+ ALL.push({id:en.q,topic,src:/^https?:/.test(l[i])?l[i]:'https://en.wikipedia.org/wiki/'+encodeURIComponent(l[i]).replace(/'/g,'%27'),en,es:cut(l[i+2])});i+=3}}
+for(const k in TOPICS)if(!ALL.some(q=>q.topic===k))delete TOPICS[k];
+const byId=new Map(ALL.map(q=>[q.id,q]));
+
+// seen: answered questions, oldest first. round: the questions of this game, each with its shuffled answers (o) and the one chosen (p).
+let S={view:'home',topics:[],seen:[],round:[],i:0},L=new URLSearchParams(location.search).get('lang');
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&Array.isArray(o.seen)){S={...S,...o};S.topics=S.topics.filter(k=>TOPICS[k]);S.seen=S.seen.filter(k=>byId.has(k));
+ if(!S.round.length||!S.round.every(r=>byId.has(r.id))||!S.round[S.i])Object.assign(S,{view:'home',round:[],i:0})}if(!T[L])L=localStorage.getItem('lang')}catch{}
+if(!T[L])L='en';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));localStorage.setItem('lang',L)}catch{}};
+const mix=a=>{for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const go=o=>{Object.assign(S,o);show()};
+const count=e=>{try{window.IRAMALA?.count?.(e)}catch{}};
+const live=()=>S.round.length&&S.round.some(r=>r.p==null);
+
+// Ten questions, shared out between the topics. New ones first, and then the ones answered longest ago.
+function start(){
+ const ks=mix(S.topics.length?[...S.topics]:Object.keys(TOPICS)),piles=ks.map(k=>{const q=ALL.filter(q=>q.topic===k);
+  return[...mix(q.filter(q=>!S.seen.includes(q.id))),...q.filter(q=>S.seen.includes(q.id)).sort((a,b)=>S.seen.indexOf(a.id)-S.seen.indexOf(b.id))]});
+ const old=p=>p.length?S.seen.indexOf(p[0].id):1e9,round=[];
+ // Take from the topics in turn. A topic with nothing new waits while another still has something.
+ while(round.length<ROUND&&piles.some(p=>p.length)){const fresh=piles.some(p=>p.length&&old(p)<0);
+  for(const p of piles)if(round.length<ROUND&&p.length&&(!fresh||old(p)<0))round.push(p.shift())}
+ count('start');
+ go({view:'play',i:0,round:mix(round).map(q=>({id:q.id,o:mix([0,1,2,3])}))})}
+
+function show(focus=true){save();const t=T[L];
+ document.documentElement.lang=L;document.title=t.title;document.querySelector('meta[name=description]').content=t.desc;
+ $('more-games').hidden=S.view==='play';
+ ({home,play,end})[S.view](t);
+ if(focus){scrollTo(0,0);const h=app.querySelector('h2,.q');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}}
+const on=(id,f)=>$(id)&&$(id).addEventListener('click',f);
+
+function home(t){
+ app.innerHTML=`<div class="top"><a class="brand" href="https://iramala.com/${L==='es'?'?lang=es':''}">Iramala Games</a><div id="lang" role="group" aria-label="${t.lang}"><button lang="en" aria-pressed="${L==='en'}">English</button><button lang="es" aria-pressed="${L==='es'}">Español</button></div></div>
+<h1>${t.title}</h1><p>${t.lede}</p><fieldset><legend>${t.pick}</legend><div class="topics">${Object.keys(TOPICS).map(k=>{const q=ALL.filter(q=>q.topic===k);return`<label><input type="checkbox" value="${k}"${S.topics.includes(k)?' checked':''}><span class="tile">${icon(k)}<b>${name(k)}</b><small>${t.seen(q.filter(q=>S.seen.includes(q.id)).length,q.length)}</small></span></label>`}).join('')}</div></fieldset>
+<div class="stack">${live()?`<button id="cont">${t.cont}</button>`:''}<button class="main" id="start"></button><p class="note">${t.note}</p></div>`;
+ const label=()=>$('start').textContent=S.topics.length?t.go:t.all;label();
+ for(const c of app.querySelectorAll('input'))c.onchange=()=>{S.topics=[...app.querySelectorAll('input:checked')].map(c=>c.value);save();label()};
+ for(const b of $('lang').children)b.onclick=()=>{L=b.lang;show(false);$('lang').querySelector(`[lang=${L}]`).focus({preventScroll:true})};
+ on('start',start);on('cont',()=>go({view:'play'}))}
+
+function play(t){
+ const r=S.round[S.i],q=byId.get(r.id),w=q[L],done=r.p!=null,ok=r.p===0;
+ const dots=S.round.map((r,i)=>`<i class="${r.p==null?'':r.p?'no':'ok'}${i===S.i?' now':''}"></i>`).join('');
+ const say=a=>a[[...q.id].reduce((n,c)=>n+c.charCodeAt(0),0)%a.length];
+ const host=new URL(q.src).hostname.replace('www.',''),src=host==='en.wikipedia.org'?'Wikipedia':host;
+ app.innerHTML=`<nav><button id="menu">${t.menu}</button><div class="dots" role="img" aria-label="${t.dots(S.i+1,S.round.length)}">${dots}</div></nav>
+<div class="say"><p class="topic">${icon(q.topic)}${name(q.topic)}</p><p class="q">${w.q}</p></div>
+<div class="opts">${r.o.map(n=>`<button data-n="${n}"${done?` disabled class="${n?n===r.p?'wrong':'dim':'right'}"`:''}>${done&&n&&n===r.p?`<s>${w.a[n]}</s>`:`<span>${w.a[n]}</span>`}</button>`).join('')}</div>
+${done?`<div id="why" tabindex="-1"><p class="verdict">${say(ok?t.right:t.wrong)}</p><p>${w.why}</p><p class="who"><b>${t.who}</b> <a href="${q.src}" target="_blank" rel="noopener">${src}</a>${L==='es'?', en inglés':''}.</p></div><footer><button class="main" id="next">${S.i<S.round.length-1?t.next:t.last}</button></footer>`:'<div style="height:24px"></div>'}`;
+ on('menu',()=>go({view:'home'}));
+ if(!done)for(const b of app.querySelectorAll('.opts button'))b.onclick=()=>{r.p=+b.dataset.n;S.seen=S.seen.filter(k=>k!==q.id).concat(q.id);if(!live())count('finish');
+  show(false);const y=$('why');y.focus({preventScroll:true});y.scrollIntoView({block:'nearest'});
+  // The sticky button covers the last lines: leave room for it.
+  const over=y.getBoundingClientRect().bottom-app.querySelector('footer').getBoundingClientRect().top;if(over>0)scrollBy(0,over+8)};
+ on('next',()=>S.i<S.round.length-1?go({i:S.i+1}):go({view:'end'}))}
+
+function end(t){
+ const n=S.round.filter(r=>r.p===0).length,miss=S.round.filter(r=>r.p),all=S.round.length;
+ app.innerHTML=`<nav><button id="menu">${t.menu}</button></nav><div class="score"><h2 class="stamp">${n}/${all}</h2><p>${t.marks[n===all?5:n>=9?4:n>=7?3:n>=5?2:n>=3?1:0]}</p></div>
+${miss.length?`<h3>${t.missed}</h3><ul>${miss.map(r=>{const w=byId.get(r.id)[L];return`<li>${w.q}<b>${w.a[0]}</b></li>`}).join('')}</ul>`:''}
+<div class="stack"><button class="main" id="again">${t.again}</button><button id="change">${t.change}</button></div>`;
+ on('menu',()=>go({view:'home'}));on('change',()=>go({view:'home'}));on('again',start)}
+
+show(false);
+}</script></body></html>
